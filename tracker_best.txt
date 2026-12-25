@@ -186,7 +186,7 @@ udp://open.demonii.com:1337/announce
 
 udp://open.tracker.cl:1337/announce
 
-http://tracker.qu.ax:6969/announce
+udp://tracker.qu.ax:6969/announce
 
 udp://tracker.theoks.net:6969/announce
 
@@ -198,13 +198,11 @@ udp://tracker.bittor.pw:1337/announce
 
 udp://tracker.startwork.cv:1337/announce
 
-udp://tracker2.dler.org:80/announce
+http://tracker.dler.org:6969/announce
 
-udp://tracker.dler.org:6969/announce
+http://tracker2.dler.org:80/announce
 
 http://tracker.dler.com:6969/announce
-
-udp://explodie.org:6969/announce
 
 udp://tracker.t-rb.org:6969/announce
 
@@ -216,6 +214,8 @@ https://tracker.aburaya.live:443/announce
 
 https://track3r.site:443/announce
 
+https://t1.hloli.org:443/announce
+
 udp://93.158.213.92:1337/announce
 
 udp://151.242.104.187:80/announce
@@ -226,7 +226,7 @@ udp://185.121.168.96:1337/announce
 
 udp://138.186.10.167:1337/announce
 
-http://43.250.54.126:6969/announce
+udp://43.250.54.126:6969/announce
 
 udp://209.141.59.16:6969/announce
 
@@ -236,17 +236,15 @@ udp://34.66.57.33:80/announce
 
 udp://34.66.57.33:1337/announce
 
-udp://211.75.205.187:80/announce
+http://211.75.205.188:6969/announce
 
-udp://211.75.205.187:6969/announce
+http://211.75.205.187:80/announce
 
 http://211.75.210.221:6969/announce
 
-udp://23.157.120.14:6969/announce
-
 udp://85.17.12.232:6969/announce
 
-udp://135.125.236.64:6969/announce
+udp://23.157.120.14:6969/announce
 
 udp://65.109.28.17:6969/announce
 
@@ -255,4 +253,6 @@ udp://95.217.80.20:6969/announce
 udp://95.217.80.22:6969/announce
 
 udp://65.109.28.33:6969/announce
+
+udp://135.125.236.64:6969/announce
 
